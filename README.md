@@ -18,7 +18,7 @@ A curated collection of open source projects under TuyaOpen, dedicated to buildi
 
 ## Maintenance & Support
 
-- **Maintenaner**: [[Edward](https://github.com/adwuard) or [TuyaOpen Technical Team](https://github.com/orgs/tuya/teams/tuyaopen-team)]
+- **Maintainer**: [Edward](https://github.com/adwuard) or [TuyaOpen Technical Team](https://github.com/orgs/tuya/teams/tuyaopen-team)
 - **Support Channels**: [e.g., GitHub Issues / TuyaOpen Developer Forum / Email]
 
 
